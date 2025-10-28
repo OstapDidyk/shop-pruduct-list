@@ -1,0 +1,72 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "imageUrl": "https://picsum.photos/200",
+      "name": "Laptop Asus",
+      "count": 4,
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "weight": 1000,
+      "comments": [
+        {
+          "id": 1,
+          "productId": 1,
+          "description": "Good product",
+          "date": "25-10-2025"
+        },
+        {
+          "id": 2,
+          "productId": 1,
+          "description": "Fast and good laptop",
+          "date": "26-10-2025"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "imageUrl": "https://picsum.photos/201",
+      "name": "Smartphone Samsung",
+      "count": 10,
+      "size": {
+        "width": 0,
+        "height": 0
+      },
+      "weight": 200,
+      "comments": [
+        {
+          "id": 1,
+          "productId": 1,
+          "description": "Excellent phone",
+          "date": "26-10-2025"
+        }
+      ]
+    },
+    {
+      "id": "4841",
+      "imageUrl": "https://picsum.photos/204",
+      "name": "Dishwasheк",
+      "count": 14,
+      "size": {
+        "width": 74,
+        "height": 45
+      },
+      "weight": 2000,
+      "comments": []
+    },
+    {
+      "id": "ec79",
+      "imageUrl": "https://picsum.photos/206",
+      "name": "Dishwasherк",
+      "count": 6,
+      "size": {
+        "width": 8,
+        "height": 7
+      },
+      "weight": "234",
+      "comments": []
+    }
+  ]
+}
